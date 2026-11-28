@@ -29,7 +29,7 @@ def cadastrar_plano(nome, valor, duracao):
     if not nome.strip():
         raise ValueError("Nome do plano é obrigatório")
 
-    if valor <= 0:
+    if valor < 0:
         raise ValueError("Valor deve ser maior que zero")
 
     if duracao <= 0:
